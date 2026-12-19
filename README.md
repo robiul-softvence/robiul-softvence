@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Robiul Islam Ashiq — MERN Stack Developer at Softvence Alpha" width="100%" />
+<img src="./assets/profile-banner.svg?v=817f05b" alt="Robiul Islam Ashiq — MERN Stack Developer at Softvence Alpha" width="100%" />
 
 <br />
 
