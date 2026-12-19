@@ -26,11 +26,11 @@
       <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#020617" flood-opacity="0.45"/>
     </filter>
     <style>
-      .title { font-family: Inter, Segoe UI, Arial, sans-serif; font-size: 58px; font-weight: 800; fill: #ffffff; letter-spacing: -1.5px; }
-      .role { font-family: Inter, Segoe UI, Arial, sans-serif; font-size: 25px; font-weight: 700; fill: #bae6fd; }
+      .title { font-family: Inter, Segoe UI, Arial, sans-serif; font-size: 46px; font-weight: 800; fill: #ffffff; letter-spacing: -1.5px; }
+      .role { font-family: Inter, Segoe UI, Arial, sans-serif; font-size: 24px; font-weight: 700; fill: #bae6fd; }
       .sub { font-family: Inter, Segoe UI, Arial, sans-serif; font-size: 18px; fill: #dbeafe; }
       .chip { font-family: Inter, Segoe UI, Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #e0f2fe; }
-      .code { font-family: Consolas, Menlo, monospace; font-size: 17px; }
+      .code { font-family: Consolas, Menlo, monospace; font-size: 15px; }
       .float { animation: float 5s ease-in-out infinite; }
       .floatSlow { animation: float 7s ease-in-out infinite reverse; }
       .pulse { animation: pulse 3.2s ease-in-out infinite; transform-origin: center; }
@@ -79,9 +79,9 @@
     </g>
   </g>
 
-  <g class="float" filter="url(#shadow)" transform="translate(792 62)">
-    <rect x="0" y="0" width="344" height="236" rx="20" fill="#020617" fill-opacity="0.72" stroke="#7dd3fc" stroke-opacity="0.38"/>
-    <path d="M0 48 H344" stroke="#ffffff" stroke-opacity="0.1"/>
+  <g class="float" filter="url(#shadow)" transform="translate(824 62)">
+    <rect x="0" y="0" width="312" height="236" rx="20" fill="#020617" fill-opacity="0.72" stroke="#7dd3fc" stroke-opacity="0.38"/>
+    <path d="M0 48 H312" stroke="#ffffff" stroke-opacity="0.1"/>
     <circle cx="28" cy="24" r="7" fill="#fb7185"/>
     <circle cx="52" cy="24" r="7" fill="#fbbf24"/>
     <circle cx="76" cy="24" r="7" fill="#34d399"/>
