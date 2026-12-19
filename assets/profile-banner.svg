@@ -50,7 +50,7 @@
   <path class="dash" d="M-30 302 C210 238 330 338 560 278 S940 205 1240 292" fill="none" stroke="url(#accent)" stroke-width="2" opacity="0.55"/>
   <path class="dash" d="M-20 70 C230 118 390 18 640 72 S1010 142 1240 62" fill="none" stroke="#7dd3fc" stroke-width="1.5" opacity="0.28"/>
 
-  <g class="floatSlow" opacity="0.9">
+  <g opacity="0.9">
     <circle cx="642" cy="62" r="4" fill="#7dd3fc"/>
     <circle cx="690" cy="112" r="3" fill="#c4b5fd"/>
     <circle cx="1110" cy="300" r="4" fill="#67e8f9"/>
@@ -79,7 +79,7 @@
     </g>
   </g>
 
-  <g class="float" filter="url(#shadow)" transform="translate(824 62)">
+  <g filter="url(#shadow)" transform="translate(824 62)">
     <rect x="0" y="0" width="312" height="236" rx="20" fill="#020617" fill-opacity="0.72" stroke="#7dd3fc" stroke-opacity="0.38"/>
     <path d="M0 48 H312" stroke="#ffffff" stroke-opacity="0.1"/>
     <circle cx="28" cy="24" r="7" fill="#fb7185"/>
